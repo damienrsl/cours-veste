@@ -1,0 +1,1147 @@
+{
+ "titre": "Une veste se lit en cinq secondes",
+ "chapo": "Bomber, Harrington, M-65, caban, trench, coque Gore-Tex : d'où vient chaque veste, quels détails la définissent, dans quelle matière elle est faite, ce qu'elle coûte en France et d'occasion, et comment la distinguer d'une copie.",
+ "meta": "Cours · Vestes et outdoor · 40 min",
+ "hook": "Le MA-1 était d'abord bleu nuit, la Harrington doit son nom à un feuilleton américain, et « Trucker » est un mot inventé par des collectionneurs japonais dans les années 1990.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "Un sukajan, blouson souvenir japonais en satin : deux aigles brodés sur le devant, bord-côte rayé au col. Photo : Quercus acuta, CC BY-SA 4.0"
+ },
+ "credits_titre": "Faits relevés le 30/11/2026, chacun sourcé dans <a href=\"https://github.com/damienrsl/cours-veste/blob/main/recherche.md\">recherche.md</a> : Alpha Industries, Barbour, Baracuta, Burberry, K-Way, Levi Strauss & Co, Schott NYC, Vetra, Gore, Toyo Enterprise, Wikipédia, Vinted (prix demandés), JNTO (détaxe) et BCE (change). <a href=\"https://damienrsl.github.io/cours-vetement/\">Tous les cours vêtement</a>. Photos Wikimedia Commons, libres de droits :",
+ "credits": [
+  "Sukajan, devant : Quercus acuta, CC BY-SA 4.0",
+  "Blouson de type MA-1 : Menswear Market (Robert Sheie), CC BY 2.0",
+  "Blouson A-2 : Daderot, CC0",
+  "M-65 : Godzilla0936, CC BY-SA 4.0",
+  "Veste en jean : NikosLikomitros, CC0",
+  "Bleu de travail : FreCha, CC BY-SA 4.0",
+  "Veste Carhartt : Eli Duke from Portland, OR, USA, CC BY-SA 2.0",
+  "Blouson de club AZA : JSFarman, CC BY-SA 4.0",
+  "Sukajan, dos : Quercus acuta, CC BY-SA 4.0",
+  "Trench dessiné : David Ring, CC0",
+  "Attaches de duffle-coat : DocteurCosmos, CC BY-SA 3.0",
+  "Caban : Kris Karlov, CC0",
+  "Veste Gore-Tex ancienne : Joe Mabel, CC BY-SA 4.0",
+  "Parka inuit : Gaius Cornelius (présumé), Public domain",
+  "Anorak dessiné : David Ring, CC0",
+  "Coton ciré : Steven Lilley, CC BY-SA 2.0",
+  "Veste de travail : ajay_suresh, CC BY 2.0",
+  "Tissu déperlant : alinja, CC BY-SA 3.0",
+  "Perfecto Schott : Rundvald, CC BY-SA 4.0",
+  "Lewis Leathers Aviakit : Timken Bearing, CC BY-SA 3.0",
+  "Veste de type Harrington : ajay_suresh, CC BY 2.0",
+  "K-Way : Blyngre, CC BY-SA 3.0"
+ ],
+ "chapitres": [
+  {
+   "titre": "Anatomie",
+   "accroche": "Avant de dire si c'est un bomber ou une harrington, regarde six endroits. Pas le logo.",
+   "chiffre": {
+    "v": "6 zones",
+    "t": "à lire sur n'importe quelle veste : col, épaules, poches, fermeture, doublure, bas."
+   },
+   "paras": [
+    "Prends un MA-1 d'Alpha Industries. Le col, les poignets et l'ourlet sont en bord-côte, un tricot élastique à côtes. Sur la manche gauche, une petite poche zippée porte une étiquette « Remove Before Flight », et la doublure intérieure est orange vif. Trois détails suffisent à le nommer, et c'est la méthode de tout ce cours : lire les détails avant la marque.",
+    "Commence toujours par le col. Un col chemise en cuir, c'est le blouson aviateur A-2, adopté en 1931 pour remplacer le col tricoté de son prédécesseur ; un col en bord-côte, c'est le MA-1, qui remplace le col en fourrure du B-15. Un col en velours côtelé, c'est la veste cirée Barbour. Un col montant qui cache une capuche, c'est la M-65.",
+    "Regarde ensuite l'épaule et la poitrine. L'empiècement (yoke en anglais) est une pièce de tissu cousue en haut du dos ou de la poitrine, qui donne sa forme à la veste. Chez Levi's, le Type III de 1961 se reconnaît à ses deux coutures en V sur le devant, alors que ses grands frères Type I et Type II ont des plis. Cherche ces coutures dans une annonce : c'est la façon la plus rapide de savoir de quelle génération on parle.",
+    "Passe aux poches. Une poche plaquée est simplement cousue par-dessus le tissu ; une poche à soufflet a des côtés pliés qui s'ouvrent quand on la remplit, comme sur les deux poches de la Barbour Bedale. Une poche à rabat se ferme par un morceau de tissu qui la recouvre. La M-65 en compte quatre : deux grandes aux hanches et deux moyennes à la poitrine.",
+    "Termine par la fermeture, la doublure et le bas. Le Perfecto de Schott a un zip asymétrique, décalé sur le côté, et le duffle-coat se ferme avec des bûchettes et des cordes, pensées pour des mains gantées. La doublure peut être orange (MA-1), en coton enduit (Barbour) ou en tartan (Harrington). Le bas peut être côtelé, serré par un cordon ou simplement droit ; la tirette du zip, elle, peut porter une languette de cuir, comme sur le MA-1 Heritage d'Alpha."
+   ],
+   "tableau": {
+    "cols": [
+     "Zone",
+     "Ce qu'elle te dit"
+    ],
+    "rows": [
+     [
+      "Col",
+      "La famille"
+     ],
+     [
+      "Empiècement",
+      "La coupe, l'époque"
+     ],
+     [
+      "Poches",
+      "L'usage"
+     ],
+     [
+      "Fermeture",
+      "Le climat"
+     ],
+     [
+      "Doublure",
+      "La chaleur"
+     ],
+     [
+      "Bas, poignets",
+      "La coupe"
+     ]
+    ]
+   },
+   "note": "Les noms de détails sont anglais et n'ont pas d'équivalent figé en français : « yoke » (empiècement), « storm flap » (rabat tempête), « bellows pocket » (poche à soufflet). Pour chercher sur Vinted, tape le mot anglais ou le nom du modèle : c'est celui des annonces.",
+   "citation": "Regarde le col avant le logo.",
+   "quiz": [
+    {
+     "q": "Quelle veste a un col en bord-côte, une poche zippée sur la manche gauche et une doublure orange ?",
+     "options": [
+      "Une Harrington",
+      "Un MA-1",
+      "Une M-65"
+     ],
+     "bonne": 1,
+     "ok": "Un MA-1. Col, poignets et ourlet côtelés, poche utilitaire de manche, doublure orange réversible : c'est sa fiche d'identité.",
+     "ko": "Non : c'est le MA-1. La Harrington a une doublure tartan, la M-65 un col montant avec capuche cachée."
+    },
+    {
+     "q": "Vrai ou faux : sur une M-65, la capuche est cousue de façon visible sur le col.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "La capuche est dissimulée dans le col, à sortir en cas de besoin.",
+     "ko": "Non : elle est rangée dans le col. C'est justement ce qui fait la M-65."
+    },
+    {
+     "q": "Quel détail distingue le Type III de Levi's de ses grands frères ?",
+     "options": [
+      "Deux coutures en V sur le devant",
+      "Un col en velours côtelé",
+      "Une doublure tartan"
+     ],
+     "bonne": 0,
+     "ok": "Les deux coutures en V : le Type III supprime les plis des Types I et II.",
+     "ko": "Non : ce sont les deux coutures en V. Le velours côtelé est celui de la Barbour, le tartan celui de la Harrington."
+    }
+   ],
+   "photo": {
+    "src": "bomber.jpg",
+    "cap": "Un blouson de type MA-1 signé Polo Ralph Lauren : col, poignets et ourlet en bord-côte, poche zippée sur la manche. Photo : Menswear Market (Robert Sheie), CC BY 2.0"
+   }
+  },
+  {
+   "titre": "Familles",
+   "accroche": "Une veste est toujours née d'un besoin : se battre, travailler, jouer ou se montrer.",
+   "chiffre": {
+    "v": "4 besoins",
+    "t": "à l'origine de presque toutes les vestes : l'armée, le travail, le sport, la ville."
+   },
+   "paras": [
+    "Les vestes d'armée sont écrites par un règlement, pas par un styliste. Le MA-1 est fait pour des pilotes, la M-65 pour des fantassins en 1965, la parka N-3B pour des équipages de vol en régions très froides. Résultat : des poches nombreuses, des tissus solides, des couleurs sobres. C'est la famille des vestes qui servent à quelque chose.",
+    "Les vestes de travail doivent survivre. Vetra, qui fabrique en France depuis 1927, parle de coutures à double aiguille, de points d'arrêt et de renforts aux endroits qui tirent. Le bleu de travail français, la Detroit de Carhartt et la veste en jean de Levi's sont trois vêtements d'ouvrier devenus des vêtements de mode. Leur point commun : une toile épaisse, qui change avec l'usage.",
+    "Le sport a inventé la veste qui ne gêne pas le mouvement. La Harrington est née comme veste de golf, le teddy vient des universités américaines, et le sukajan des soldats américains stationnés au Japon. Dans cette famille, le bord-côte, le nylon fin et les pressions disent « liberté de bouger ». Ce sont aussi des vestes dont le prix dépend énormément du nom : voir le chapitre Prix.",
+    "La ville a récupéré les vestes de marins et de soldats, puis les a habillées. Le caban et le duffle-coat viennent de la marine, le trench de la guerre de 14-18, le blazer des clubs d'aviron. Ces manteaux ont des boutons, des cols et des laines plutôt que des zips et du nylon. Plus la veste est longue et sa matière drue, plus elle est « de ville » : c'est une règle de lecture, pas une loi.",
+    "La cinquième famille, l'outdoor, a son propre chapitre : anorak, K-Way, coque Gore-Tex. Son besoin n'est ni un règlement ni un métier, c'est la météo. Attention, les marques ne restent pas dans leur famille. Alpha Industries, marque militaire, vend aujourd'hui des surchemises et collabore avec des créateurs comme Aries ou Andersson Bell ; Carhartt, marque de travail, a sa ligne de mode, Carhartt WIP."
+   ],
+   "tableau": {
+    "cols": [
+     "Famille",
+     "Besoin d'origine"
+    ],
+    "rows": [
+     [
+      "Armée",
+      "Un règlement"
+     ],
+     [
+      "Travail",
+      "Un chantier"
+     ],
+     [
+      "Sport",
+      "Un mouvement"
+     ],
+     [
+      "Ville",
+      "Un code"
+     ],
+     [
+      "Outdoor",
+      "Un climat"
+     ]
+    ]
+   },
+   "etapes": [
+    {
+     "titre": "Le col",
+     "texte": "Rabattu, montant, côtelé, en velours : il donne la famille en une seconde."
+    },
+    {
+     "titre": "Les poches",
+     "texte": "Plaquées et nombreuses : travail ou armée. Cachées et fines : ville. Zippées : sport ou outdoor."
+    },
+    {
+     "titre": "Le tissu",
+     "texte": "Épais et mat : travail. Brillant et nylon : armée de l'air ou sport. Laine drue : marine."
+    }
+   ],
+   "note": "Beaucoup de vestes sont à cheval sur deux familles : la veste en jean est du travail devenu mode, la Harrington un vêtement de golf devenu uniforme de subcultures. Les trois réflexes ci-dessus sont des règles de lecture, pas des lois : le classement sert à se repérer, pas à trancher.",
+   "citation": "Une veste est la réponse à un problème.",
+   "quiz": [
+    {
+     "q": "Quel est l'intrus parmi ces vestes de l'armée ?",
+     "options": [
+      "MA-1",
+      "M-65",
+      "Barbour Bedale"
+     ],
+     "bonne": 2,
+     "ok": "La Bedale : Barbour l'a dessinée en 1980 pour l'équitation, pas pour une armée.",
+     "ko": "Non : l'intrus est la Barbour Bedale, une veste de campagne pour l'équitation, dessinée en 1980."
+    },
+    {
+     "q": "Vrai ou faux : la Harrington est née comme une veste de golf.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Le « G » du modèle G9 de Baracuta est dit venir de « golf ».",
+     "ko": "Non : elle est bien née en veste de golf, légère et ample, pour swinguer sans être gêné."
+    }
+   ]
+  },
+  {
+   "titre": "Armée",
+   "accroche": "Le MA-1 était d'abord bleu nuit. Le vert, c'est venu après.",
+   "chiffre": {
+    "v": "−51 °C",
+    "t": "la température pour laquelle l'armée américaine a conçu la parka N-3B."
+   },
+   "paras": [
+    "Le MA-1 est présenté à l'armée américaine en 1949, selon Alpha Industries, comme successeur du B-15. Il troque le col de fourrure contre un col en tricot de laine et passe au nylon, plus léger. Contrairement à ce qu'on croit, il n'était pas vert à l'origine : il sortait bleu nuit, et c'est pendant les guerres de Corée et du Vietnam qu'il devient surtout vert. La doublure orange réversible sert à être repéré par les secours en cas de crash.",
+    "La M-65 arrive en 1965 et remplace la M-1951. Elle est conçue par Alpha Industries dans un satin de nylon et de coton très serré, qui coupe le vent, et sa coupe est large (« Oversized Fit » chez Alpha) pour se superposer à d'autres couches. On retrouve ses quatre poches, son col qui cache une capuche et son cordon à la taille. Après la guerre, des vétérans la portent pour manifester : c'est l'une des raisons pour lesquelles elle est devenue un symbole.",
+    "Le blouson A-2 est plus ancien : l'armée de l'air américaine l'adopte le 9 mai 1931, en cuir de cheval, avec un col chemise et des passants d'épaule. Les équipages peignent souvent des dessins dans le dos. Pour le grand froid, il y a la parka N-3B, conçue au début des années 1950 pour des températures descendant jusqu'à −51 °C (−60 °F). Ces deux pièces ne s'adressent pas au même ciel : l'une au cockpit, l'autre à la piste glacée.",
+    "Une veste d'armée peut disparaître, puis revenir. La spécification du A-2 est annulée le 26 février 1951 et remplacée par celle du B-15C. La marine américaine, elle, continue à fournir son blouson G-1, sauf une brève interruption entre 1979 et le début de 1981. L'armée de l'air réhabilite le A-2 comme symbole du pilote moderne : son port est de nouveau autorisé après le 18 septembre 1987.",
+    "Pour reconnaître une pièce d'armée, cherche la logique. Chaque détail répond à un geste : une poche de manche pour ce qu'on attrape sans bouger, un col qui cache une capuche, un cordon pour couper le vent. Pose-toi la question « à quoi ça sert ? » devant chaque détail : si tu ne trouves pas, il est peut-être là pour la déco. Au Japon, des marques comme Buzz Rickson's refont ces vestes à l'identique : le chapitre Prix donne un repère."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste",
+     "Pour qui, quand"
+    ],
+    "rows": [
+     [
+      "A-2 cuir",
+      "Pilotes, 1931"
+     ],
+     [
+      "MA-1",
+      "Pilotes de jet, 1949"
+     ],
+     [
+      "M-65",
+      "Fantassins, 1965"
+     ],
+     [
+      "N-3B",
+      "Grand froid, années 1950"
+     ]
+    ]
+   },
+   "note": "Les dates du MA-1 divergent : Alpha dit « présenté en 1949 », Wikipédia dit « développé dans les années 1950 » et « contrat gagné par Alpha en 1963 ». Alpha se dit « établie en octobre 1959 » : le MA-1 de 1949 est donc antérieur à la marque, qui renvoie à un prédécesseur, Dobbs Industries. Le plus sûr est de dire « fin des années 1940 à années 1960 ». À noter aussi : l'Alpha M-65 vendue aujourd'hui (240 €) est en 50 % coton, 50 % polyester, plus en nylon-coton.",
+   "citation": "Dans une veste militaire, chaque détail a servi à quelque chose.",
+   "quiz": [
+    {
+     "q": "Lequel est le blouson de pilote en cuir de cheval, adopté en 1931 ?",
+     "options": [
+      "Le MA-1",
+      "Le A-2",
+      "Le N-3B"
+     ],
+     "bonne": 1,
+     "ok": "Le A-2, adopté le 9 mai 1931, en cuir de cheval à l'origine, avec col chemise.",
+     "ko": "Non : c'est le A-2. Le MA-1 est en nylon et date de la fin des années 1940, la N-3B est une parka."
+    },
+    {
+     "q": "De quelle couleur était le MA-1 d'origine, selon Alpha Industries ?",
+     "options": [
+      "Vert sauge",
+      "Bleu nuit",
+      "Orange vif"
+     ],
+     "bonne": 1,
+     "ok": "Bleu nuit : le vert est venu pendant les guerres de Corée et du Vietnam. L'orange est la doublure.",
+     "ko": "Non : bleu nuit. L'orange est la doublure intérieure, et le vert est venu plus tard."
+    },
+    {
+     "q": "Vrai ou faux : la doublure orange du MA-1 sert à se camoufler.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "L'orange est faite pour être vue : retourné, le blouson montre sa face orange aux secours.",
+     "ko": "Non : c'est l'inverse du camouflage. L'orange sert à être repéré par les secours après un crash."
+    }
+   ],
+   "versus": [
+    {
+     "src": "a2.jpg",
+     "cap": "Un blouson A-2 en cuir de l'armée de l'air, exposé en musée : col chemise, passants d'épaule, deux poches à rabat. Photo : Daderot, CC0"
+    },
+    {
+     "src": "m65.jpg",
+     "cap": "Une M-65 de l'armée américaine : quatre poches à rabat, col montant, épaulettes. Photo : Godzilla0936, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "titre": "Travail",
+   "accroche": "Le vêtement de l'atelier est devenu celui du défilé, sans presque changer.",
+   "chiffre": {
+    "v": "3 poches",
+    "t": "plaquées, dont une à la poitrine : la signature du bleu de travail français."
+   },
+   "paras": [
+    "Le bleu de travail français est une veste droite, non doublée, avec trois poches plaquées dont une à la poitrine, et des poignets boutonnés. Vetra, fondé à Paris en 1927, la fait encore en France. La marque Le Mont Saint Michel dit avoir dessiné la sienne à Pontorson en 1913. Vetra explique que les teintes sombres (bleu, noir, un marron appelé cachou) étaient les plus faciles à teindre pour les tissus de travail.",
+    "Le tissu fait la veste. La moleskine française a un fini satiné (« sateen »), dense et résistante, alors que la moleskine britannique est brossée, plus douce. Après la Seconde Guerre mondiale, le sergé de coton a pris le dessus en France, pendant que les Anglo-Saxons se tournaient vers le drill et le serge. Le chevron (« herringbone ») est presque indéchirable, selon Vetra, et servait aux peintres et aux mécaniciens.",
+    "Aux États-Unis, la Detroit Jacket de Carhartt, marque fondée à Detroit en 1889, apparaît en 1954 sous le nom de « Zipper Jacket » : une veste courte pour bouger et atteindre sa ceinture à outils. Les vestes Carhartt sont typiquement en toile de coton de 12 onces, qui prend la forme du corps avec le temps. Carhartt WIP, la ligne de mode née en 1994 d'une licence accordée à un couple suisse, Edwin et Salomée Faeh, propose aujourd'hui l'« OG Detroit » à environ 249 € de prix conseillé chez un revendeur. Les versions varient selon les saisons : toile bio, denim ou toile « Dearborn ».",
+    "Levi's invente la veste en jean rivetée dans les années 1870, avec trois plis. La version de 1905, le Type I, a une seule poche poitrine et deux plis, et ses rabats de poche disparaissent pendant la Seconde Guerre mondiale. Le Type III, présenté en octobre 1961, supprime les plis et ajoute les coutures en V. Le mot « Trucker », lui, n'a été adopté que vers la fin des années 1990, inventé par des collectionneurs japonais.",
+    "Comment vérifier une veste de travail toi-même ? Retourne-la et regarde les coutures, surtout aux coins de poches, aux emmanchures et en bas de la patte de boutonnage. Chez Vetra, les coutures à double aiguille et les points d'arrêt (de petites barres de fil serré) renforcent les coins de poches et les fins de couture. Une couture simple, fine, qui bâille quand tu tires, n'a pas été pensée pour un chantier."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste de travail",
+     "Origine"
+    ],
+    "rows": [
+     [
+      "Bleu de travail",
+      "France, XIXe siècle"
+     ],
+     [
+      "Chore jacket",
+      "Nom américain du bleu"
+     ],
+     [
+      "Detroit (Carhartt)",
+      "États-Unis, 1954"
+     ],
+     [
+      "Trucker (Levi's)",
+      "Type III, 1961"
+     ]
+    ]
+   },
+   "note": "Les origines du « bleu de travail » varient selon les sources : Vetra dit 1927, Le Mont Saint Michel dit 1913, d'autres citent Adolphe Lafont à Lyon en 1844. Retiens seulement qu'il date du XIXe siècle. Le Carhartt 1954 vient de sites secondaires (Thrifted, Stridewise) : non vérifié chez Carhartt. Le nom « chore jacket » est l'équivalent américain du bleu de travail : il désigne la même coupe droite à trois poches.",
+   "citation": "Une veste de travail se juge à ses coutures, pas à son étiquette.",
+   "quiz": [
+    {
+     "q": "Combien de poches a un bleu de travail français classique ?",
+     "options": [
+      "Une",
+      "Trois, plaquées",
+      "Quatre à soufflet"
+     ],
+     "bonne": 1,
+     "ok": "Trois poches plaquées, dont une sur la poitrine. Quatre à soufflet, c'est une M-65.",
+     "ko": "Non : trois poches plaquées, dont une à la poitrine. Quatre à soufflet, c'est la M-65."
+    },
+    {
+     "q": "Quel mot a été inventé par des collectionneurs japonais à la fin des années 1990 ?",
+     "options": [
+      "Chore jacket",
+      "Trucker",
+      "Detroit"
+     ],
+     "bonne": 1,
+     "ok": "« Trucker » : Levi's dit que le nom a été adopté à la fin des années 1990, inventé par des collectionneurs japonais de vintage.",
+     "ko": "Non : « Trucker ». Levi's dit que ce nom vient de collectionneurs japonais, adopté à la fin des années 1990."
+    }
+   ],
+   "versus": [
+    {
+     "src": "bleu.jpg",
+     "cap": "Un bleu de travail, veste et pantalon, exposé en musée : boutons sur toute la hauteur, trois poches plaquées. Photo : FreCha, CC BY-SA 4.0"
+    },
+    {
+     "src": "carhartt.jpg",
+     "cap": "Une veste Carhartt en toile de coton : capuche doublée en sherpa, poches zippées, petit écusson Carhartt. Photo : Eli Duke from Portland, OR, USA, CC BY-SA 2.0"
+    }
+   ],
+   "photo": {
+    "src": "jean.jpg",
+    "cap": "Une veste en jean délavée : deux poches poitrine à rabat, coutures verticales sur le devant, boutons à tige. Photo : NikosLikomitros, CC0"
+   }
+  },
+  {
+   "titre": "Sport",
+   "accroche": "La veste de golf, le teddy du campus, le souvenir de Yokosuka : trois vestes nées pour bouger.",
+   "chiffre": {
+    "v": "Harvard 1865",
+    "t": "année où l'équipe de baseball de Harvard aurait lancé les pulls à lettre, ancêtres du teddy (source : GQ, 2012)."
+   },
+   "paras": [
+    "La Harrington est une veste courte, légère, à col droit, souvent doublée de tartan. Baracuta la fabrique à Manchester, et son modèle G9 date des années 1930, décliné aujourd'hui en cuir, en suède, en laine melton ou en version thermique. Le « G » est dit venir de « golf », parce que la veste était ample pour swinguer sans gêne. Un autre fabricant, Grenfell, affirme avoir sorti une veste identique à la même époque.",
+    "Son nom vient d'une série télévisée américaine, Peyton Place. Le personnage de Rodney Harrington, joué par Ryan O'Neal entre 1964 et 1969, portait une Baracuta, et un commerçant de Londres l'aurait étiquetée « Harrington » dans sa vitrine. Aujourd'hui, une G9 neuve coûte 399 € sur le site de Baracuta, alors qu'une « veste harrington » tout court se demande 30 € en médiane sur Vinted (30/11/2026). Baracuta explique aussi que le tartan Fraser de la doublure vient d'un accord avec le chef du clan dans les années 1930, puis la Britpop des années 1990 remet la veste en vitrine.",
+    "Le teddy (varsity jacket en anglais) est un blouson en laine avec des manches en cuir d'une autre couleur et une lettre en chenille, un tissu bouclé. Selon un article de GQ cité par Wikipédia, les joueurs de baseball de Harvard auraient lancé les premiers pulls à lettre en 1865. Dans les années 1930, le look est fixé : corps en laine bouillie, manches en cuir, poignets et ceinture côtelés. La lettre (« letter » en anglais, d'où le mot « letterman ») se gagne par le sport, elle ne s'achète pas.",
+    "Le sukajan est la version japonaise. Pendant l'occupation américaine (1945 à 1952), des soldats stationnés à Yokosuka font broder des blousons souvenirs : le mot mêle « Yokosuka » et « jumper » prononcé à la japonaise. Ils sont en soie ou en rayonne, brodés de tigres, de dragons ou du mont Fuji. Kosho & Co., la société qui deviendra Toyo Enterprise, en aurait fabriqué la grande majorité, avec des artisans de l'industrie du kimono de Kiryu et d'Ashikaga.",
+    "La coach jacket est un blouson en nylon fin, à col chemise, qui se ferme par pressions. On la dit née chez les entraîneurs américains, mais aucune source solide n'a été trouvée pour ce cours : on la classe donc comme « origine floue ». Son nylon fin sèche vite et coupe le vent sans épaissir, ce qui convient à quelqu'un qui reste debout au bord du terrain. Pour la reconnaître : col chemise, pressions sur toute la hauteur, cordon au bas, dos plat sans couture."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste",
+     "Son signe"
+    ],
+    "rows": [
+     [
+      "Harrington",
+      "Doublure tartan"
+     ],
+     [
+      "Teddy",
+      "Manches en cuir"
+     ],
+     [
+      "Coach",
+      "Pressions, nylon fin"
+     ],
+     [
+      "Sukajan",
+      "Broderies sur satin"
+     ]
+    ]
+   },
+   "note": "Wikipédia indique que « Harrington » est une marque déposée en France depuis 1985. À vérifier à l'INPI avant de nommer une pièce de ta propre marque avec ce mot : le dépôt peut avoir changé ou ne couvrir que certaines classes de produits. L'origine de la coach jacket reste non documentée ici.",
+   "citation": "Un teddy se gagne, un sukajan se commande.",
+   "quiz": [
+    {
+     "q": "Qui a donné son nom à la Harrington ?",
+     "options": [
+      "Un golfeur anglais",
+      "Un personnage de série, Rodney Harrington",
+      "Le fondateur de Baracuta"
+     ],
+     "bonne": 1,
+     "ok": "Rodney Harrington, personnage de Peyton Place (série américaine, 1964 à 1969). La veste est la G9 de Baracuta.",
+     "ko": "Non : le nom vient d'un personnage de série, Rodney Harrington. La veste s'appelle G9 chez Baracuta."
+    },
+    {
+     "q": "Vrai ou faux : « sukajan » mêle « Yokosuka » et « jumper ».",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "C'est un blouson souvenir né à Yokosuka, près d'une base navale, après la guerre.",
+     "ko": "Non : c'est bien « Yokosuka » plus « jumper ». Le sukajan est né près de la base navale américaine de Yokosuka."
+    },
+    {
+     "q": "Quel détail fait un teddy ?",
+     "options": [
+      "Manches en cuir et lettre en chenille",
+      "Doublure tartan",
+      "Cordon de serrage au bas"
+     ],
+     "bonne": 0,
+     "ok": "Des manches en cuir d'une autre couleur et une lettre en chenille : le look est fixé dans les années 1930.",
+     "ko": "Non : un teddy a un corps en laine, des manches en cuir et une lettre en chenille. Le tartan est celui de la Harrington."
+    }
+   ],
+   "versus": [
+    {
+     "src": "teddy.jpg",
+     "cap": "Un blouson de club américain de la fin des années 1940 : col en bord-côte, épaules contrastées, initiales brodées « AZA ». Photo : JSFarman, CC BY-SA 4.0"
+    },
+    {
+     "src": "sukajan2.jpg",
+     "cap": "Le dos d'un sukajan : « YOKOSUKA » brodé, un aigle, le mont Fuji, des fleurs de cerisier. Photo : Quercus acuta, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "titre": "Ville",
+   "accroche": "Le caban, le duffle et le trench ont tous commencé sur un bateau ou dans une tranchée.",
+   "chiffre": {
+    "v": "2 rangées",
+    "t": "de boutons sur un caban : trois ou quatre par rangée, souvent frappés d'une ancre."
+   },
+   "paras": [
+    "Le caban (peacoat en anglais) est court, croisé, en laine épaisse. Le mot « pea-jacket » existe en anglais depuis au moins 1717. Il vient peut-être du néerlandais « pij », une laine grossière, ou d'un « pilot cloth » selon la marine américaine : les deux théories coexistent. La marine américaine en distribue un modèle standard depuis 1897, avec des boutons à ancre, d'abord en kersey bleu marine puis, dans les années 1970, en melton noir plus rugueux.",
+    "Le duffle-coat porte le nom de Duffel, ville belge où l'on tissait une laine épaisse dès les années 1450. La Royal Navy en achète en quantité dans les années 1890, puis en distribue une version camel pendant la guerre de 14-18. Les bûchettes de bois ou de corne et les cordes se ferment même avec des gants, et la grande capuche couvrait une casquette de marin. Gloverall rachète des surplus, puis lance sa propre version en 1954, avec des fermetures en cuir et en corne de buffle.",
+    "Le trench est un manteau de pluie en gabardine, un tissu serré et déperlant que Thomas Burberry dit avoir inventé en 1879. En 1901, Burberry soumet au ministère de la Guerre britannique un projet d'imperméable d'officier, et les épaulettes et les anneaux en D arrivent pendant la guerre de 14-18. Ces anneaux tenaient des cartes ou un sabre : la légende des grenades est un mythe. Burberry et Aquascutum, qui remonte à ses années 1850, revendiquent tous deux l'invention du trench : aucune source solide ne tranche.",
+    "Le blazer est une veste de club, pas de costume. La version la mieux documentée est la veste rouge vif du Lady Margaret Boat Club de Cambridge, fondé en 1825, décrite comme « blazer » dans une lettre de 1889. L'histoire du navire HMS Blazer, très répandue, n'est pas confirmée par les sources de l'époque. Le blazer reste plus décontracté qu'une veste de costume, avec ses boutons métalliques sur le devant et les manches, dorés sur la version marine croisée.",
+    "La surchemise, ou « shacket » (shirt plus jacket), est une chemise épaisse portée comme une veste. Son ancêtre le plus cité est la chemise CPO de la marine américaine, une chemise de laine lourde pour les chefs de la marine (Chief Petty Officers), qui date des années 1930 selon des sites de marques. Schott en vend toujours une version en laine. Attention aux recherches trop larges : « surchemise » seul donne une médiane de 10 € sur Vinted, un prix de chemise, pas de CPO en laine."
+   ],
+   "tableau": {
+    "cols": [
+     "Manteau",
+     "Tissu typique"
+    ],
+    "rows": [
+     [
+      "Caban",
+      "Laine melton ou kersey"
+     ],
+     [
+      "Duffle-coat",
+      "Laine duffel épaisse"
+     ],
+     [
+      "Trench",
+      "Gabardine"
+     ],
+     [
+      "Blazer",
+      "Laine, lin, flanelle"
+     ],
+     [
+      "Surchemise",
+      "Laine, flanelle"
+     ]
+    ]
+   },
+   "note": "Pour le caban, les sources divergent : « pij » néerlandais ou « P-cloth » américain. La date de la chemise CPO repose sur des sites de marques, pas sur les archives de la marine : à vérifier avant de la citer. Le trench Heritage de Burberry est fabriqué dans le Yorkshire, selon la marque.",
+   "citation": "La ville a toujours emprunté ses manteaux à ceux qui travaillaient dehors.",
+   "quiz": [
+    {
+     "q": "Lequel se ferme avec des bûchettes et des cordes ?",
+     "options": [
+      "Le caban",
+      "Le duffle-coat",
+      "Le trench"
+     ],
+     "bonne": 1,
+     "ok": "Le duffle-coat : bûchettes de bois ou de corne et cordes, pensées pour des mains gantées.",
+     "ko": "Non : c'est le duffle-coat. Le caban a de gros boutons, le trench une ceinture."
+    },
+    {
+     "q": "À quoi servaient les anneaux en D de la ceinture du trench ?",
+     "options": [
+      "À accrocher des grenades",
+      "À porter cartes, sabre ou équipement",
+      "À fermer le col"
+     ],
+     "bonne": 1,
+     "ok": "À porter des cartes, un sabre ou d'autres équipements. La légende des grenades est décrite comme un mythe.",
+     "ko": "Non : les anneaux servaient à porter des cartes ou un sabre. La légende des grenades est un mythe."
+    },
+    {
+     "q": "Quel manteau n'est PAS né dans la marine ?",
+     "options": [
+      "Le caban",
+      "Le duffle-coat",
+      "Le trench"
+     ],
+     "bonne": 2,
+     "ok": "Le trench : manteau d'officiers de l'armée britannique, popularisé pendant la guerre de 14-18.",
+     "ko": "Non : le caban et le duffle-coat viennent de la marine. Le trench vient des officiers de l'armée britannique."
+    }
+   ],
+   "versus": [
+    {
+     "src": "duffle.jpg",
+     "cap": "Les attaches d'un duffle-coat : deux bûchettes en forme de cône, glissées dans des boucles de cuir. Photo : DocteurCosmos, CC BY-SA 3.0"
+    },
+    {
+     "src": "peacoat.jpg",
+     "cap": "Un caban bleu marine : deux rangées de boutons à ancre, larges revers, poches latérales. Photo : Kris Karlov, CC0"
+    }
+   ],
+   "photo": {
+    "src": "trench.jpg",
+    "cap": "Un trench dessiné à l'encre : double boutonnage, ceinture à boucle, poches à rabat. Dessin : David Ring, CC0"
+   }
+  },
+  {
+   "titre": "Outdoor",
+   "accroche": "Un anorak, un K-Way et une coque Gore-Tex ne protègent pas de la même pluie.",
+   "chiffre": {
+    "v": "10000 mm",
+    "t": "la colonne d'eau annoncée par K-Way pour sa veste Le Vrai 4.0 Claude, vendue 140 € sur son site le 30/11/2026."
+   },
+   "paras": [
+    "Les mots viennent du Grand Nord. « Parka » vient du nenets et apparaît en anglais en 1625 ; « anorak » vient du groenlandais et n'entre en anglais qu'en 1924. À l'origine, on les faisait en peau de caribou ou de phoque, pour la chasse et le kayak ; l'anorak passe au nylon au début des années 1950, et Vogue le présente comme pièce de mode en 1959. Un vrai anorak s'enfile par la tête, sans ouverture complète devant : si la veste s'ouvre de haut en bas, c'est une veste.",
+    "La parka militaire N-3B apparaît au début des années 1950, conçue pour descendre jusqu'à −51 °C ; son garnissage passe de la laine au polyester vers le milieu des années 1970. La M-51, dite « fishtail », est standardisée en 1951 selon la logique de son nom : le numéro est l'année. Les deux ont été copiées par de nombreux fabricants civils, qui les ont déclinées en toutes les couleurs dans les années 1970 et 1980. Quand tu vois une grande parka à capuche sur Vinted, vérifie la doublure et les coutures avant de croire au nom.",
+    "Le K-Way naît en 1965 à Paris : Léon-Claude Duhamel imagine un coupe-vent compact, dans un nylon enduit que son père s'est vu proposer par un tisseur belge. L'année suivante, l'agence Havas le rebaptise « K-Way », parce que « way » sonne américain. Aujourd'hui, la Le Vrai 4.0 Claude est annoncée à 10 000 mm de colonne d'eau et 10 000 de respirabilité, en matière 100 % recyclée. Elle se range dans sa poche, coûte 140 € sur le site de la marque, qui appartient depuis 2004 à BasicNet.",
+    "Le Gore-Tex naît d'une surprise, dans une entreprise lancée en 1958 par Bill et Vieve Gore dans leur cave du Delaware. En 1969, leur fils Bob étire très vite du PTFE et, au lieu de casser, la matière devient une membrane pleine de pores. En 1976, Gore vend pour la première fois du tissu Gore-Tex, au catalogue Early Winters, qui présente sa veste comme « peut-être la veste la plus polyvalente jamais faite ». The North Face avance environ neuf milliards de pores par pouce carré : trop petits pour une goutte d'eau, assez grands pour la vapeur.",
+    "Une veste « déperlante » fait perler l'eau grâce à un traitement de surface (DWR), mais il s'use, surtout avec les lavages en machine. Une coque (hardshell) ajoute une membrane et des coutures étanchées par une bande collée. Une softshell est un tissu stretch qui résiste au vent et à une averse sans être étanche. Pour la marque canadienne de coques haut de gamme, voir le <a href=\"https://damienrsl.github.io/cours-arcteryx/\">cours Arc'teryx</a>."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste",
+     "Elle protège de"
+    ],
+    "rows": [
+     [
+      "Coupe-vent léger",
+      "Vent, averse"
+     ],
+     [
+      "Softshell",
+      "Vent, petite pluie"
+     ],
+     [
+      "Coque Gore-Tex",
+      "Pluie qui dure"
+     ],
+     [
+      "Parka N-3B",
+      "Grand froid"
+     ]
+    ]
+   },
+   "note": "Les seuils de « waterproof » ne sont pas d'accord : 800 mm (ministère de la Défense britannique), 1 500 mm (usage courant au Royaume-Uni), 4 000 mm (EMPA suisse), 10 000 mm pour « rainproof » chez Finisterre. Un chiffre en millimètres ne dit rien de l'usure du traitement déperlant ni de la qualité des coutures. La date de la première veste Gore-Tex varie aussi : 1976 chez Gore, 1977 chez Quartz.",
+   "citation": "Étanche, déperlant, résistant à l'eau : trois mots, trois promesses différentes.",
+   "quiz": [
+    {
+     "q": "Quel mot vient du groenlandais ?",
+     "options": [
+      "Parka",
+      "Anorak",
+      "Duffle"
+     ],
+     "bonne": 1,
+     "ok": "Anorak, entré en anglais en 1924. Parka vient du nenets, déjà noté en 1625.",
+     "ko": "Non : « anorak » vient du groenlandais. « Parka » vient du nenets, et « duffle » de la ville belge de Duffel."
+    },
+    {
+     "q": "Vrai ou faux : une veste déperlante est étanche.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Le traitement DWR fait perler l'eau, mais il s'use. L'étanchéité vient d'une membrane et de coutures étanchées.",
+     "ko": "Non : déperlant veut dire que l'eau perle, pas qu'elle ne passe pas. Pour une pluie qui dure, il faut une membrane et des coutures étanchées."
+    },
+    {
+     "q": "À quel prix s'attendre en neuf pour un K-Way Le Vrai 4.0 Claude ?",
+     "options": [
+      "Environ 40 €",
+      "Environ 140 €",
+      "Environ 400 €"
+     ],
+     "bonne": 1,
+     "ok": "Environ 140 € sur le site de K-Way le 30/11/2026, pour 10 000 mm de colonne d'eau annoncée.",
+     "ko": "Non : environ 140 € sur le site de la marque le 30/11/2026."
+    }
+   ],
+   "versus": [
+    {
+     "src": "parka-inuit.jpg",
+     "cap": "Une parka inuit exposée en musée : capuche, manches, aucun zip, matière translucide cousue en bandes. Photo : Gaius Cornelius (présumé), Public domain (domaine public)"
+    },
+    {
+     "src": "anorak.jpg",
+     "cap": "Un anorak dessiné à l'encre : capuche, demi-zip, poches fendues, poignets côtelés. Dessin : David Ring, CC0"
+    }
+   ],
+   "photo": {
+    "src": "gore-early.jpg",
+    "cap": "Une ancienne veste de pluie Gore-Tex : capuche, poche à rabat, étiquette Gore-Tex, poignets à scratch. Photo : Joe Mabel, CC BY-SA 4.0"
+   }
+  },
+  {
+   "titre": "Matières",
+   "accroche": "Le tissu décide de la pluie, du froid, du poids et de l'âge de ta veste.",
+   "chiffre": {
+    "v": "6 oz",
+    "t": "le grammage annoncé par Barbour pour le coton ciré « Thornproof » de sa Bedale."
+   },
+   "paras": [
+    "Le coton ciré est un coton imprégné de cire de paraffine ou d'abeille ; Barbour décrit sa Bedale en coton ciré « Thornproof » de 6 oz, avec une doublure en coton enduit. Dans les années 1920, la paraffine a remplacé l'huile de lin, qui jaunissait et durcissait par temps froid, mais le tissu respire peu et pèse plus lourd que les matières modernes. Il se recire environ une fois par an, de préférence en été, avec la cire du fabricant. Barbour propose le recirage dans son catalogue depuis 1921.",
+    "La gabardine est un tissu serré, déperlant sans enduit : celui du trench, que Burberry dit avoir inventé, avec une version « tropicale » plus légère pour les saisons douces. La moleskine française est satinée, dense et résistante, alors que la moleskine britannique est brossée et plus douce. La toile « hopsack » (natté), plus facile à teindre ou à blanchir, était la base des vestes de travail colorées de Vetra. La toile de coton épaisse (canvas) est celle des vestes de travail américaines.",
+    "Le nylon existe avant la Seconde Guerre mondiale, mais il n'entre dans les vêtements de vol qu'après : c'est la matière de l'armée de l'air et du coupe-vent, légère et brillante. Le MA-1 d'Alpha est en « Flight Nylon ». La M-65 militaire était en « Nyco », un mélange nylon et coton à parts égales, dès 1966. Attention : l'Alpha M-65 « Heritage » vendue aujourd'hui annonce 50 % coton et 50 % polyester, plus de nylon.",
+    "La laine est la matière du froid et des manteaux de ville. Le melton est une laine foulée, dense et presque feutrée, le tissu du caban moderne : plus rugueux que le kersey, il demande une doublure matelassée pour tenir aussi chaud. Le duffel est une laine épaisse, à l'origine belge, plus douce et plus pelucheuse aujourd'hui. La laine bouillie, tricotée puis feutrée, sert aux teddys ; le caban est en melton ou en kersey, le duffle en duffel : trois laines, trois usages.",
+    "Une membrane (Gore-Tex et ses rivales) bloque l'eau et laisse sortir la vapeur. Son traitement déperlant (DWR) est classiquement à base de fluoropolymères, des PFAS aujourd'hui contestés : des chercheurs estiment que des finitions au silicone ou aux hydrocarbures donnent une performance comparable. Le duvet se mesure en « fill power » : le volume d'une once de duvet, en pouces cubes. 600 à 650, c'est bien ; 700 à 750, très bien ; 800 et plus, excellent. Pour le reste, voir le cours Doudounes du <a href=\"https://damienrsl.github.io/cours-vetement/\">hub</a>."
+   ],
+   "tableau": {
+    "cols": [
+     "Matière",
+     "Sa force"
+    ],
+    "rows": [
+     [
+      "Coton ciré",
+      "Étanche, lourd"
+     ],
+     [
+      "Gabardine",
+      "Déperlante, serrée"
+     ],
+     [
+      "Moleskine",
+      "Dense, résistante"
+     ],
+     [
+      "Flight nylon",
+      "Léger, coupe-vent"
+     ],
+     [
+      "Melton",
+      "Chaud, dense"
+     ],
+     [
+      "Membrane",
+      "Étanche, respire"
+     ]
+    ]
+   },
+   "note": "Le grammage « 6 oz » est celui annoncé par Barbour sur sa fiche ; la page lue ne précise pas l'unité de surface. Les échelles de fill power citées viennent de Wikipédia et sont celles des sacs de couchage : à titre de repère seulement. Le « Nyco » à 50/50 date de 1966 (Wikipédia), pas de 1965.",
+   "citation": "Lis la matière avant la marque.",
+   "quiz": [
+    {
+     "q": "Quelle matière doit être recirée environ une fois par an ?",
+     "options": [
+      "La gabardine",
+      "Le coton ciré",
+      "Le nylon"
+     ],
+     "bonne": 1,
+     "ok": "Le coton ciré. Sans recirage, il perd son imperméabilité.",
+     "ko": "Non : le coton ciré. Gabardine et nylon n'ont pas de cire à renouveler."
+    },
+    {
+     "q": "Vrai ou faux : l'Alpha M-65 Heritage vendue en 2026 est en nylon-coton.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "La fiche annonce 50 % coton et 50 % polyester.",
+     "ko": "Non : la fiche de la M-65 Heritage annonce 50 % coton et 50 % polyester. Le Nyco nylon-coton était celui de l'armée."
+    },
+    {
+     "q": "Lequel est le tissu satiné des vestes de travail françaises ?",
+     "options": [
+      "La moleskine",
+      "La gabardine",
+      "Le tweed"
+     ],
+     "bonne": 0,
+     "ok": "La moleskine française, au fini satiné, dense et résistante. La britannique est brossée.",
+     "ko": "Non : c'est la moleskine. La gabardine est un sergé serré, le tweed une laine rêche."
+    }
+   ],
+   "photo": {
+    "src": "barbour.jpg",
+    "cap": "Gros plan sur un coton ciré patiné : poche à rabat, bouton, surface mate et marbrée. Photo : Steven Lilley, CC BY-SA 2.0"
+   }
+  },
+  {
+   "titre": "Coupe",
+   "accroche": "Boxy, cropped, oversize : trois mots pour dire où s'arrête la veste et combien elle tombe.",
+   "chiffre": {
+    "v": "76 à 81 cm",
+    "t": "longueur du dos annoncée de la Barbour Bedale. Sa grande sœur Beaufort : 84 à 86,5 cm."
+   },
+   "paras": [
+    "La coupe se lit en trois mesures : la longueur du dos, la largeur au torse et la longueur de manche. Les marques donnent des noms à ces coupes, mais ils ne sont pas normalisés. Alpha Industries appelle « Loose Fit » le MA-1, et dit que cette coupe n'a pas bougé depuis la spécification militaire. Elle appelle « Oversized Fit » sa M-65 Heritage, tandis que Barbour décrit sa Bedale comme une veste à la coupe plus courte et généreuse.",
+    "Levi's montre bien la différence entre boxy et ajusté. Le Type I et le Type II sont « boxy » : carrés, avec des plis sur le devant. Le Type III, en 1961, supprime les plis et devient « tapered », plus ajusté, avec deux coutures en V qui marquent la taille, et il est vendu de la fin de 1961 à 1967. Même veste, deux silhouettes : le Type III de Jack Lucier est ajusté, sans plis, en denim préchargé (« preshrunk »).",
+    "La longueur change tout. Une veste courte s'arrête à la taille ou aux hanches : bomber, trucker, Harrington. Une veste de pluie de campagne descend plus bas : le dos de la Barbour Bedale mesure 76 à 81 cm, celui de la Beaufort 84 à 86,5 cm. Chez Burberry, le trench Kensington est classique à épaules structurées, le Chelsea ajusté, le Waterloo long à épaules légèrement arrondies et le Mayfair court et léger.",
+    "Pour vérifier une coupe sans l'essayer, mesure toi-même. Pose la veste à plat : largeur d'une aisselle à l'autre, largeur d'épaule à épaule, longueur du col à l'ourlet et longueur de manche, de l'épaule au poignet. Compare avec une veste que tu portes et qui te va. Quand tu achètes au Japon, demande les cotes en centimètres : l'étiquette de taille ne suffit pas.",
+    "Pour l'assortiment, retiens un principe d'équilibre, qui est un avis et non une règle. Une veste courte et ample (le MA-1 « Loose Fit », la M-65 « Oversized Fit ») se porte avec un pantalon plus droit. Une veste longue se porte avec une base plus ajustée, pour garder une silhouette lisible. La seule vraie règle : si les proportions te font hésiter devant le miroir, prends une photo et regarde-la en petit."
+   ],
+   "tableau": {
+    "cols": [
+     "Veste",
+     "Longueur du dos"
+    ],
+    "rows": [
+     [
+      "Bomber, trucker",
+      "À la taille"
+     ],
+     [
+      "Barbour Bedale",
+      "76 à 81 cm"
+     ],
+     [
+      "Barbour Beaufort",
+      "84 à 86,5 cm"
+     ],
+     [
+      "Duffle, trench",
+      "Cuisse à genou"
+     ]
+    ]
+   },
+   "note": "Les mots « boxy », « cropped » et « oversize » ne sont pas normalisés : une coupe « oversize » chez une marque peut être une coupe normale chez une autre. Seules les cotes en centimètres permettent de comparer. Les longueurs de la dernière ligne du tableau sont des ordres de grandeur, pas des cotes de fabricant.",
+   "citation": "Seules les cotes en centimètres comparent vraiment deux vestes.",
+   "quiz": [
+    {
+     "q": "Laquelle est la plus longue, d'après les cotes officielles de Barbour ?",
+     "options": [
+      "La Bedale",
+      "La Beaufort"
+     ],
+     "bonne": 1,
+     "ok": "La Beaufort : 84 à 86,5 cm de dos, contre 76 à 81 cm pour la Bedale.",
+     "ko": "Non : la Beaufort, avec 84 à 86,5 cm de dos contre 76 à 81 cm pour la Bedale."
+    },
+    {
+     "q": "Vrai ou faux : « oversize » est une norme de taille.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "C'est un mot de marketing, pas une norme. Seules les cotes en centimètres permettent de comparer.",
+     "ko": "Non : ce n'est pas une norme. Deux marques peuvent appeler « oversize » deux coupes très différentes."
+    }
+   ],
+   "photo": {
+    "src": "chore.jpg",
+    "cap": "Une veste de travail à la coupe droite et carrée : trois poches plaquées, boutons sur le devant, aucune taille marquée. Photo : ajay_suresh, CC BY 2.0"
+   }
+  },
+  {
+   "titre": "Saison",
+   "accroche": "Une seule veste ne couvre pas l'année : on s'habille en couches, pas en épaisseur.",
+   "chiffre": {
+    "v": "3 couches",
+    "t": "dans le système standard de l'outdoor : base, isolation, coque."
+   },
+   "paras": [
+    "Le système en trois couches est la référence de l'outdoor. La couche de base éloigne la sueur de la peau. La couche intermédiaire isole : laine, polaire, synthétique ou duvet. La coque protège du vent et de l'eau, et c'est elle que tu enlèves ou remets selon la météo : les coques dures sont tissées et résistent aux déchirures, les softshells sont plus fragiles et ne sont pas étanches.",
+    "En ville, la logique est la même avec d'autres vestes. Une surchemise ou un blazer fait office de couche intermédiaire, le caban, le duffle ou le trench de couche extérieure. Alpha présente le MA-1 comme une version plus légère du B-15, adaptée aux saisons plus douces. La Barbour Bedale accepte une doublure zippée (Warm Pile ou Polarquilt) et une capuche : une veste qui change de saison.",
+    "Pour la pluie, regarde trois choses en plus du chiffre en millimètres. Les coutures sont-elles étanchées par une bande collée ? Les zips, la capuche, les poignets et l'ourlet peuvent laisser passer l'eau, et les poches ne sont pas toujours étanches. Le traitement déperlant s'use avec les lavages et la saleté : de l'eau qui ne perle plus sur l'extérieur, c'est le signe qu'il faut nettoyer la veste et refaire le traitement.",
+    "L'entretien prolonge la saison. Le déperlant d'usine peut se réactiver à la chaleur, et des sprays ou des produits de lavage permettent de le refaire. Une Barbour se nettoie à la main avec un chiffon humide, et se recire ; depuis 2020, la marque regroupe sous le nom « Wax for Life » le recirage, la réparation et la revente de pièces d'occasion (« Re-Loved »). Une veste mal entretenue perd ses qualités bien avant d'être usée.",
+    "Pour le grand froid, les vestes isolées prennent le relais : parka N-3B, doudoune, peau lainée. Elles ne sont pas l'objet de ce cours, car il y a un cours Doudounes à part, dans le <a href=\"https://damienrsl.github.io/cours-vetement/\">hub</a>. Pour le duvet, on parle de « fill power » : plus le chiffre est haut, plus le duvet gonfle et plus il isole pour un même poids. Retiens seulement que ce qui chauffe, c'est l'air emprisonné, pas l'épaisseur du tissu."
+   ],
+   "tableau": {
+    "cols": [
+     "Situation",
+     "Veste à regarder"
+    ],
+    "rows": [
+     [
+      "Mi-saison sec",
+      "MA-1, Harrington, trucker"
+     ],
+     [
+      "Averse",
+      "Coupe-vent type K-Way"
+     ],
+     [
+      "Pluie qui dure",
+      "Coque, coton ciré"
+     ],
+     [
+      "Froid sec",
+      "Caban, duffle, N-3B"
+     ],
+     [
+      "Très grand froid",
+      "Parka, doudoune"
+     ]
+    ]
+   },
+   "note": "Aucun fabricant lu ici ne donne une plage de températures de confort pour une veste de ville : seule la N-3B est liée à −51 °C. Le tableau est un guide de lecture fondé sur l'usage, pas une mesure. La phrase sur l'air emprisonné est un principe général, non sourcé.",
+   "citation": "On ne choisit pas une veste pour un jour, mais pour la couche qu'elle occupe.",
+   "quiz": [
+    {
+     "q": "Dans le système en trois couches, quel est le rôle de la coque ?",
+     "options": [
+      "Évacuer la sueur",
+      "Isoler du froid",
+      "Protéger du vent et de l'eau"
+     ],
+     "bonne": 2,
+     "ok": "Protéger du vent et de l'eau. L'isolation, c'est la couche intermédiaire.",
+     "ko": "Non : la coque protège du vent et de l'eau. La base évacue la sueur, la couche intermédiaire isole."
+    },
+    {
+     "q": "Que contrôler en plus de la colonne d'eau d'une veste de pluie ?",
+     "options": [
+      "Le logo",
+      "Les coutures étanchées",
+      "La couleur"
+     ],
+     "bonne": 1,
+     "ok": "Les coutures étanchées : sans elles, l'eau passe par les piqûres, même avec un tissu à 20 000 mm.",
+     "ko": "Non : les coutures. Une bande collée sur les piqûres est aussi importante que la colonne d'eau."
+    }
+   ],
+   "photo": {
+    "src": "perle.jpg",
+    "cap": "Des gouttes d'eau qui perlent sur le tissu d'une veste, et des zones plus sombres où le traitement ne tient plus et où l'eau s'étale. Photo : alinja, CC BY-SA 3.0"
+   }
+  },
+  {
+   "titre": "Mythes",
+   "accroche": "Cinq vestes ont changé la mode, et chacune doit son aura à un film, une moto ou un feuilleton.",
+   "chiffre": {
+    "v": "5,50 $",
+    "t": "prix de vente du premier Perfecto moto de Schott, en 1928, chez un concessionnaire Harley-Davidson de Long Island."
+   },
+   "paras": [
+    "Irving Schott et son frère Jack fondent Schott Bros en 1913, d'abord pour des imperméables. Irving nomme ses cuirs haut de gamme « Perfecto » d'après son cigare cubain préféré, et le Perfecto moto, à zip asymétrique, sort en 1928. Marlon Brando en porte un dans L'Équipée sauvage (1953), et des écoles interdisent le blouson. Attention : certaines sources disent que celui de Brando était une réplique de la marque Durable, pas un Schott.",
+    "En 1936, Duncan Barbour lance la combinaison International pour la moto. Les équipes britanniques la portent aux courses internationales jusqu'en 1977, quand Barbour quitte la moto. En 1964, Steve McQueen et l'équipe américaine la portent aux Six Jours internationaux, en Allemagne de l'Est. Barbour sort sa première collection Steve McQueen en 2011, pour les 75 ans de l'International, après avoir reçu un premier Royal Warrant du duc d'Édimbourg en 1974.",
+    "La M-65 est un vêtement militaire qui change de sens. Robert De Niro la porte dans Taxi Driver (1976), Sylvester Stallone dans Rambo, Woody Allen dans Annie Hall, rappelle Alpha. Les vétérans qui manifestent contre la guerre du Vietnam la portent aussi, et elle est produite pour les civils depuis le début des années 1970 au moins. C'est ce détour qui fait le mythe : une veste faite pour obéir devient une veste pour protester.",
+    "La Harrington est un petit vêtement de golf de Manchester que la télévision américaine transforme en star. La série Peyton Place le met en scène dès 1964, et la Britpop des années 1990 le fait revenir. Baracuta, qui la fabrique depuis les années 1930, a marqué les 85 ans du G9 par un livre en édition limitée. Elle est revenue au premier plan avec des groupes britanniques et, en France, son nom est même déposé comme marque depuis 1985, selon Wikipédia.",
+    "Le Type III de Levi's est dessiné par Jack Lucier et présenté en octobre 1961. Il devient Lot 70505 en 1967, pour aller avec le jean 505. Le nom « Trucker », lui, n'est inventé que vers la fin des années 1990, par des collectionneurs japonais de vintage. Le mot qui fait vendre aujourd'hui n'est donc pas celui de Levi's d'époque."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Sa scène"
+    ],
+    "rows": [
+     [
+      "Perfecto",
+      "Brando, 1953"
+     ],
+     [
+      "Barbour International",
+      "McQueen, 1964"
+     ],
+     [
+      "M-65",
+      "De Niro, 1976"
+     ],
+     [
+      "Harrington",
+      "Peyton Place"
+     ],
+     [
+      "Trucker Type III",
+      "Les collectionneurs japonais"
+     ]
+    ]
+   },
+   "note": "Schott dit que Brando portait un Perfecto « One Star » ; d'autres sources évoquent une réplique de Durable. Les dates de McQueen divergent selon les pages de Barbour : on retient 1964 pour les Six Jours, et 2011 pour la première collection. L'histoire des 85 ans du G9 vient d'un article de Wallpaper, lu seulement via un résumé.",
+   "citation": "Un mythe, c'est un vêtement plus une scène.",
+   "quiz": [
+    {
+     "q": "Quel film a rendu le blouson Perfecto célèbre ?",
+     "options": [
+      "L'Équipée sauvage",
+      "Taxi Driver",
+      "Top Gun"
+     ],
+     "bonne": 0,
+     "ok": "L'Équipée sauvage (1953), avec Marlon Brando.",
+     "ko": "Non : L'Équipée sauvage, avec Brando. Taxi Driver, c'est la M-65."
+    },
+    {
+     "q": "Vrai ou faux : « Trucker » est le nom donné par Levi's au Type III en 1961.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Levi's dit que « Trucker » a été adopté à la fin des années 1990, inventé par des collectionneurs japonais.",
+     "ko": "Non : le nom est tardif. Levi's dit qu'il a été inventé vers la fin des années 1990 par des collectionneurs japonais."
+    },
+    {
+     "q": "Qui porte la M-65 dans Taxi Driver ?",
+     "options": [
+      "Marlon Brando",
+      "Robert De Niro",
+      "Steve McQueen"
+     ],
+     "bonne": 1,
+     "ok": "Robert De Niro, en 1976, selon Alpha Industries. Brando, c'est le Perfecto, McQueen la Barbour.",
+     "ko": "Non : Robert De Niro. Brando est associé au Perfecto, McQueen à la Barbour International."
+    }
+   ],
+   "versus": [
+    {
+     "src": "perfecto.jpg",
+     "cap": "Un Perfecto de Schott : zip asymétrique, ceinture, poches zippées, étiquette « Perfecto Schott Bros ». Photo : Rundvald, CC BY-SA 4.0"
+    },
+    {
+     "src": "lewis.jpg",
+     "cap": "Un blouson de moto Lewis Leathers « Aviakit » : double zip en biais, ceinture, doublure rouge, écussons « 59 ». Photo : Timken Bearing, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes, trois minutes, en boutique, au Japon ou sur Vinted : vraie pièce, copie ou simple inspiration ?",
+   "chiffre": {
+    "v": "5 gestes",
+    "t": "avant de payer : étiquette, intérieur, zip, matière, annonce."
+   },
+   "paras": [
+    "Trois mots à ne pas confondre. Une vraie pièce vient de la marque dont elle porte le nom. Une copie reprend le nom ou le logo pour tromper. Une inspiration reprend la forme sans le nom : c'est la M-65 ou la Harrington que fait toute la fast fashion, et le piège de Vinted est l'annonce qui laisse croire qu'une inspiration est la vraie, avec des mots comme « style Barbour » ou « type Alpha ».",
+    "Premier geste : lis l'étiquette et la fiche. La composition, le pays et le nom du modèle doivent être cohérents. Une M-65 Alpha de 2026 est en 50 % coton et 50 % polyester : si une annonce parle de « nylon-coton neuf », demande une photo de l'étiquette. Un MA-1 Alpha porte une étiquette drapeau sur la manche gauche et une poche zippée avec « Remove Before Flight ».",
+    "Deuxième geste : retourne la veste, et regarde la doublure, les coutures, le bord-côte. Chez Alpha, la doublure orange est normale, mais certaines teintes n'en ont pas : stone, arctic blue, all black, organic beige, pastel grey. Un MA-1 sans orange n'est donc pas forcément un faux. Troisième geste : teste le zip et les boutons, que des revendeurs disent gravés au nom de Barbour sur une vraie.",
+    "Quatrième geste : touche la matière. Une veste cirée est mate, un peu grasse, avec un col en velours côtelé, et un nylon d'aviateur est lisse et dense, avec un bord-côte qui reprend sa forme. Cinquième geste : compare l'annonce à ce que tu vois, cherche les mêmes mots-clés et regarde les dix prix suivants. Un prix très inférieur à la médiane doit avoir une raison.",
+    "Si le doute reste, il existe des sorties propres. Pour une Barbour d'occasion, la marque propose depuis 2020 « Wax for Life » : recirage, réparation, et revente de pièces « Re-Loved ». Demande toujours la facture d'achat, ou passe par un revendeur agréé quand la pièce coûte cher. Et si le vendeur refuse de montrer l'étiquette de composition, c'est une information en soi : ces gestes ne prouvent rien seuls, mais ils réduisent le risque."
+   ],
+   "etapes": [
+    {
+     "titre": "Lis l'étiquette",
+     "texte": "Composition, pays, modèle : tout doit tenir ensemble. Compare avec la fiche officielle de la marque."
+    },
+    {
+     "titre": "Retourne la veste",
+     "texte": "Doublure, coutures, bord-côte. Regarde ce que la fiche officielle dit de la doublure avant de conclure."
+    },
+    {
+     "titre": "Teste zip et boutons",
+     "texte": "Les boutons et tirettes gravés au nom de la marque sont un indice, jamais une preuve."
+    },
+    {
+     "titre": "Touche la matière",
+     "texte": "Cire mate et grasse, nylon lisse et dense, laine drue : chaque famille a sa main."
+    },
+    {
+     "titre": "Compare l'annonce",
+     "texte": "Mêmes mots-clés, dix annonces, la médiane. Le prix très bas doit s'expliquer."
+    }
+   ],
+   "tableau": {
+    "cols": [
+     "Signe",
+     "Ce qu'il dit"
+    ],
+    "rows": [
+     [
+      "Étiquette cohérente",
+      "Bon départ"
+     ],
+     [
+      "Boutons gravés",
+      "Indice, pas preuve"
+     ],
+     [
+      "Fiche et photo différentes",
+      "Alerte"
+     ],
+     [
+      "Prix très bas",
+      "Alerte"
+     ],
+     [
+      "Facture, revendeur agréé",
+      "Le plus sûr"
+     ]
+    ]
+   },
+   "note": "Aucun de ces signes ne prouve seul qu'une pièce est authentique. Je n'ai trouvé aucun système officiel de vérification par numéro de série chez Barbour : les conseils sur les boutons et tirettes gravés viennent d'un revendeur (Cho), pas de la marque. Pour une pièce chère, demande la facture ou passe par un revendeur agréé.",
+   "citation": "Trois minutes de vérification valent mieux qu'un retour de colis.",
+   "quiz": [
+    {
+     "q": "Quel détail est cité par des revendeurs comme signe d'une vraie Barbour ?",
+     "options": [
+      "Des boutons et tirettes de zip gravés",
+      "Une doublure orange",
+      "Un col en fourrure"
+     ],
+     "bonne": 0,
+     "ok": "Des boutons et des tirettes gravés au nom de la marque, selon des revendeurs. C'est un indice, pas une preuve.",
+     "ko": "Non : ce sont les boutons et tirettes de zip gravés. L'orange est un détail de MA-1, la fourrure de G-1 ou de parka."
+    },
+    {
+     "q": "Vrai ou faux : un MA-1 Alpha sans doublure orange est forcément un faux.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Certaines teintes (stone, arctic blue, all black, organic beige, pastel grey) n'ont pas de doublure orange, d'après la fiche Alpha.",
+     "ko": "Non : plusieurs teintes d'origine n'ont pas de doublure orange. Vérifie la fiche officielle avant de conclure."
+    },
+    {
+     "q": "Une annonce dit « style Barbour ». Que dit le mot « style » ?",
+     "options": [
+      "C'est une vraie Barbour",
+      "La veste imite la forme, pas forcément la marque",
+      "La veste est neuve"
+     ],
+     "bonne": 1,
+     "ok": "Le mot « style » signale une imitation de la forme. Ce n'est pas une preuve d'authenticité.",
+     "ko": "Non : « style » veut dire qu'on imite la forme. Demande l'étiquette et la fiche pour savoir ce que c'est."
+    }
+   ],
+   "photo": {
+    "src": "harrington.jpg",
+    "cap": "Une veste de type Harrington de Ben Sherman : col droit, zip, poches en biais, bord-côte, doublure à carreaux. Ce n'est pas une Baracuta G9. Photo : ajay_suresh, CC BY 2.0"
+   }
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Le même « harrington » coûte 30 € ou 399 € : tout dépend du nom écrit sur l'étiquette.",
+   "chiffre": {
+    "v": "30 → 182 €",
+    "t": "médianes demandées sur Vinted pour « veste harrington » contre « baracuta g9 », le 30/11/2026."
+   },
+   "paras": [
+    "Comment lire ces chiffres. Les prix neufs viennent des sites des marques ou de revendeurs (une étoile marque un revendeur), lus le 30/11/2026, pendant le Black Friday : certains peuvent baisser. Les prix d'occasion sont des prix demandés sur la première page de résultats de Vinted, pas des prix de vente, et la médiane est le milieu de la liste : la moitié des annonces est en dessous. Ces médianes mélangent des modèles et des états différents, donc lis-les comme des ordres de grandeur.",
+    "Repères neufs en euros, lus le 30/11/2026. Alpha Industries vend le MA-1 Heritage 200 € (certaines teintes soldées entre 100 et 140 €) et la M-65 Heritage 240 €. Barbour (site allemand) affiche la Bedale à 399 € et la Beaufort à 429 €, Baracuta la G9 à 399 €, K-Way la Le Vrai 4.0 Claude à 140 €. Vetra va de 198 € pour la veste en coton à 276 € pour la moleskine bio.",
+    "À l'autre bout, le luxe. Burberry vend un trench Kensington à 2 150 € et une veste Harrington en gabardine à 1 690 € : plus de quatre fois le prix de la G9 de Baracuta, pour la même silhouette. La gabardine est celle qu'a inventée Thomas Burberry, et ses trenchs Héritage sont fabriqués dans le Yorkshire, dit la marque. Tu paies le nom, le tissu et l'atelier, et le cours ne te dit pas quoi en penser.",
+    "Repères d'occasion sur Vinted, le 30/11/2026. « barbour bedale » a une médiane de 220 € sur 71 annonces, « barbour beaufort » de 180 €. « alpha industries ma-1 » est à 130 €, « alpha m-65 » à 140 €, « carhartt detroit jacket » à 130 €. « schott perfecto » est à 200 €, « caban saint james » à 175 €, « duffle coat gloverall » à 150 €.",
+    "Pour le Japon, il y a deux repères. Le Buzz Rickson's MA-1 « E-Type » coûte 75 900 yens TTC chez Toyo Enterprise le 30/11/2026, soit environ 434 € au cours de la BCE du 27/11 (174,81 yens pour 1 €). Et depuis le 1er novembre 2026, la détaxe japonaise n'est plus immédiate : tu paies le prix TTC, ton passeport est enregistré, puis tu demandes le remboursement à la douane en quittant le pays, avant d'enregistrer ton vol. Les produits doivent sortir du Japon sous 90 jours, contre 30 avant."
+   ],
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Neuf → Vinted (€)"
+    ],
+    "rows": [
+     [
+      "MA-1 Alpha",
+      "200 → 130"
+     ],
+     [
+      "M-65 Alpha",
+      "240 → 140"
+     ],
+     [
+      "Barbour Bedale",
+      "399 → 220"
+     ],
+     [
+      "Baracuta G9",
+      "399 → 182"
+     ],
+     [
+      "Carhartt Detroit",
+      "249* → 130"
+     ],
+     [
+      "Harrington (mot seul)",
+      "? → 30"
+     ]
+    ]
+   },
+   "note": "Médianes : page 1 des résultats Vinted, jusqu'à 96 annonces, filtrées sur le mot-clé du titre ; ce sont des prix demandés, avec du bruit (autres modèles, enfants, lots). La requête « veste en jean levis » donne 26 € : à lire comme un plancher, pas comme un prix de Type III. Carhartt* : prix conseillé d'un revendeur (Skatedeluxe, 249,99 €). Le seuil de 5 000 yens de la détaxe vient de japan-guide, pas de la page officielle JNTO lue.",
+   "citation": "Une médiane de vingt annonces vaut mieux qu'une annonce à 900 €.",
+   "quiz": [
+    {
+     "q": "À quel prix s'attendre en neuf pour un MA-1 Heritage d'Alpha Industries en Europe ?",
+     "options": [
+      "Environ 80 €",
+      "Environ 200 €",
+      "Environ 450 €"
+     ],
+     "bonne": 1,
+     "ok": "Environ 200 € : c'est le prix catalogue lu sur le site européen d'Alpha le 30/11/2026, avec des soldes à 100 ou 140 € sur certaines teintes.",
+     "ko": "Non : environ 200 €. Les 100 à 140 € du Black Friday sont des soldes sur certaines teintes."
+    },
+    {
+     "q": "Vrai ou faux : depuis le 1er novembre 2026, la détaxe au Japon est un remboursement demandé à la douane.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Tu paies le prix TTC en magasin, puis tu demandes le remboursement à la douane en quittant le Japon.",
+     "ko": "Non : c'est bien un remboursement après coup. Le système de détaxe immédiate en magasin s'est arrêté à la fin d'octobre 2026."
+    },
+    {
+     "q": "Quel est le prix catalogue de la Barbour Bedale sur le site allemand de la marque, le 30/11/2026 ?",
+     "options": [
+      "249 €",
+      "399 €",
+      "649 €"
+     ],
+     "bonne": 1,
+     "ok": "399 € pour la Bedale, 429 € pour la Beaufort.",
+     "ko": "Non : 399 €. La Beaufort, plus longue, est à 429 €."
+    }
+   ],
+   "photo": {
+    "src": "kway.jpg",
+    "cap": "Un coupe-vent K-Way bleu marine : capuche, zip à liserés jaune et blanc, logo sur la poitrine. Photo : Blyngre, CC BY-SA 3.0"
+   }
+  }
+ ]
+}
