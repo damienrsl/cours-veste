@@ -125,8 +125,8 @@
    "titre": "Familles",
    "accroche": "Une veste est toujours née d'un besoin : se battre, travailler, jouer ou se montrer.",
    "chiffre": {
-    "v": "4 besoins",
-    "t": "à l'origine de presque toutes les vestes : l'armée, le travail, le sport, la ville."
+    "v": "4",
+    "t": "besoins à l'origine de presque toutes les vestes : l'armée, le travail, le sport, la ville."
    },
    "paras": [
     "Les vestes d'armée sont écrites par un règlement, pas par un styliste. Le MA-1 est fait pour des pilotes, la M-65 pour des fantassins en 1965, la parka N-3B pour des équipages de vol en régions très froides. Résultat : des poches nombreuses, des tissus solides, des couleurs sobres. C'est la famille des vestes qui servent à quelque chose.",
@@ -292,8 +292,8 @@
    "titre": "Travail",
    "accroche": "Le vêtement de l'atelier est devenu celui du défilé, sans presque changer.",
    "chiffre": {
-    "v": "3 poches",
-    "t": "plaquées, dont une à la poitrine : la signature du bleu de travail français."
+    "v": "3",
+    "t": "poches plaquées, dont une à la poitrine : la signature du bleu de travail français."
    },
    "paras": [
     "Le bleu de travail français est une veste droite, non doublée, avec trois poches plaquées dont une à la poitrine, et des poignets boutonnés. Vetra, fondé à Paris en 1927, la fait encore en France. La marque Le Mont Saint Michel dit avoir dessiné la sienne à Pontorson en 1913. Vetra explique que les teintes sombres (bleu, noir, un marron appelé cachou) étaient les plus faciles à teindre pour les tissus de travail.",
@@ -371,7 +371,7 @@
    "titre": "Sport",
    "accroche": "La veste de golf, le teddy du campus, le souvenir de Yokosuka : trois vestes nées pour bouger.",
    "chiffre": {
-    "v": "Harvard 1865",
+    "v": "1865",
     "t": "année où l'équipe de baseball de Harvard aurait lancé les pulls à lettre, ancêtres du teddy (source : GQ, 2012)."
    },
    "paras": [
@@ -456,8 +456,8 @@
    "titre": "Ville",
    "accroche": "Le caban, le duffle et le trench ont tous commencé sur un bateau ou dans une tranchée.",
    "chiffre": {
-    "v": "2 rangées",
-    "t": "de boutons sur un caban : trois ou quatre par rangée, souvent frappés d'une ancre."
+    "v": "2",
+    "t": "rangées de boutons sur un caban : trois ou quatre par rangée, souvent frappés d'une ancre."
    },
    "paras": [
     "Le caban (peacoat en anglais) est court, croisé, en laine épaisse. Le mot « pea-jacket » existe en anglais depuis au moins 1717. Il vient peut-être du néerlandais « pij », une laine grossière, ou d'un « pilot cloth » selon la marine américaine : les deux théories coexistent. La marine américaine en distribue un modèle standard depuis 1897, avec des boutons à ancre, d'abord en kersey bleu marine puis, dans les années 1970, en melton noir plus rugueux.",
@@ -550,8 +550,8 @@
    "titre": "Outdoor",
    "accroche": "Un anorak, un K-Way et une coque Gore-Tex ne protègent pas de la même pluie.",
    "chiffre": {
-    "v": "10000 mm",
-    "t": "la colonne d'eau annoncée par K-Way pour sa veste Le Vrai 4.0 Claude, vendue 140 € sur son site le 30/11/2026."
+    "v": "10 000",
+    "t": "mm : la colonne d'eau annoncée par K-Way pour sa veste Le Vrai 4.0 Claude, vendue 140 € sur son site le 30/11/2026."
    },
    "paras": [
     "Les mots viennent du Grand Nord. « Parka » vient du nenets et apparaît en anglais en 1625 ; « anorak » vient du groenlandais et n'entre en anglais qu'en 1924. À l'origine, on les faisait en peau de caribou ou de phoque, pour la chasse et le kayak ; l'anorak passe au nylon au début des années 1950, et Vogue le présente comme pièce de mode en 1959. Un vrai anorak s'enfile par la tête, sans ouverture complète devant : si la veste s'ouvre de haut en bas, c'est une veste.",
@@ -793,8 +793,8 @@
    "titre": "Saison",
    "accroche": "Une seule veste ne couvre pas l'année : on s'habille en couches, pas en épaisseur.",
    "chiffre": {
-    "v": "3 couches",
-    "t": "dans le système standard de l'outdoor : base, isolation, coque."
+    "v": "3",
+    "t": "couches dans le système standard de l'outdoor : base, isolation, coque."
    },
    "paras": [
     "Le système en trois couches est la référence de l'outdoor. La couche de base éloigne la sueur de la peau. La couche intermédiaire isole : laine, polaire, synthétique ou duvet. La coque protège du vent et de l'eau, et c'est elle que tu enlèves ou remets selon la météo : les coques dures sont tissées et résistent aux déchirures, les softshells sont plus fragiles et ne sont pas étanches.",
@@ -955,8 +955,8 @@
    "titre": "Test",
    "accroche": "Cinq gestes, trois minutes, en boutique, au Japon ou sur Vinted : vraie pièce, copie ou simple inspiration ?",
    "chiffre": {
-    "v": "5 gestes",
-    "t": "avant de payer : étiquette, intérieur, zip, matière, annonce."
+    "v": "5",
+    "t": "gestes avant de payer : étiquette, intérieur, zip, matière, annonce."
    },
    "paras": [
     "Trois mots à ne pas confondre. Une vraie pièce vient de la marque dont elle porte le nom. Une copie reprend le nom ou le logo pour tromper. Une inspiration reprend la forme sans le nom : c'est la M-65 ou la Harrington que fait toute la fast fashion, et le piège de Vinted est l'annonce qui laisse croire qu'une inspiration est la vraie, avec des mots comme « style Barbour » ou « type Alpha ».",
