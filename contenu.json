@@ -86,11 +86,11 @@
     {
      "q": "Quelle veste a un col en bord-côte, une poche zippée sur la manche gauche et une doublure orange ?",
      "options": [
+      "Une M-65",
       "Une Harrington",
-      "Un MA-1",
-      "Une M-65"
+      "Un MA-1"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Un MA-1. Col, poignets et ourlet côtelés, poche utilitaire de manche, doublure orange réversible : c'est sa fiche d'identité.",
      "ko": "Non : c'est le MA-1. La Harrington a une doublure tartan, la M-65 un col montant avec capuche cachée."
     },
@@ -247,22 +247,22 @@
     {
      "q": "Lequel est le blouson de pilote en cuir de cheval, adopté en 1931 ?",
      "options": [
+      "Le N-3B",
       "Le MA-1",
-      "Le A-2",
-      "Le N-3B"
+      "Le A-2"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le A-2, adopté le 9 mai 1931, en cuir de cheval à l'origine, avec col chemise.",
      "ko": "Non : c'est le A-2. Le MA-1 est en nylon et date de la fin des années 1940, la N-3B est une parka."
     },
     {
      "q": "De quelle couleur était le MA-1 d'origine, selon Alpha Industries ?",
      "options": [
+      "Orange vif",
       "Vert sauge",
-      "Bleu nuit",
-      "Orange vif"
+      "Bleu nuit"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Bleu nuit : le vert est venu pendant les guerres de Corée et du Vietnam. L'orange est la doublure.",
      "ko": "Non : bleu nuit. L'orange est la doublure intérieure, et le vert est venu plus tard."
     },
@@ -332,9 +332,9 @@
     {
      "q": "Combien de poches a un bleu de travail français classique ?",
      "options": [
-      "Une",
+      "Quatre à soufflet",
       "Trois, plaquées",
-      "Quatre à soufflet"
+      "Une"
      ],
      "bonne": 1,
      "ok": "Trois poches plaquées, dont une sur la poitrine. Quatre à soufflet, c'est une M-65.",
@@ -343,11 +343,11 @@
     {
      "q": "Quel mot a été inventé par des collectionneurs japonais à la fin des années 1990 ?",
      "options": [
+      "Detroit",
       "Chore jacket",
-      "Trucker",
-      "Detroit"
+      "Trucker"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "« Trucker » : Levi's dit que le nom a été adopté à la fin des années 1990, inventé par des collectionneurs japonais de vintage.",
      "ko": "Non : « Trucker ». Levi's dit que ce nom vient de collectionneurs japonais, adopté à la fin des années 1990."
     }
@@ -375,7 +375,7 @@
     "t": "année où l'équipe de baseball de Harvard aurait lancé les pulls à lettre, ancêtres du teddy (source : GQ, 2012)."
    },
    "paras": [
-    "La Harrington est une veste courte, légère, à col droit, souvent doublée de tartan. Baracuta la fabrique à Manchester, et son modèle G9 date des années 1930, décliné aujourd'hui en cuir, en suède, en laine melton ou en version thermique. Le « G » est dit venir de « golf », parce que la veste était ample pour swinguer sans gêne. Un autre fabricant, Grenfell, affirme avoir sorti une veste identique à la même époque.",
+    "La Harrington est une veste courte, légère, à col droit, souvent doublée de tartan. Baracuta la fabrique à Manchester, et la marque fait remonter son modèle G9 aux années 1930, décliné aujourd'hui en cuir, en suède, en laine melton ou en version thermique. Le « G » est dit venir de « golf », parce que la veste était ample pour swinguer sans gêne. Un autre fabricant, Grenfell, affirme avoir sorti une veste identique à la même époque.",
     "Son nom vient d'une série télévisée américaine, Peyton Place. Le personnage de Rodney Harrington, joué par Ryan O'Neal entre 1964 et 1969, portait une Baracuta, et un commerçant de Londres l'aurait étiquetée « Harrington » dans sa vitrine. Aujourd'hui, une G9 neuve coûte 399 € sur le site de Baracuta, alors qu'une « veste harrington » tout court se demande 30 € en médiane sur Vinted (30/11/2026). Baracuta explique aussi que le tartan Fraser de la doublure vient d'un accord avec le chef du clan dans les années 1930, puis la Britpop des années 1990 remet la veste en vitrine.",
     "Le teddy (varsity jacket en anglais) est un blouson en laine avec des manches en cuir d'une autre couleur et une lettre en chenille, un tissu bouclé. Selon un article de GQ cité par Wikipédia, les joueurs de baseball de Harvard auraient lancé les premiers pulls à lettre en 1865. Dans les années 1930, le look est fixé : corps en laine bouillie, manches en cuir, poignets et ceinture côtelés. La lettre (« letter » en anglais, d'où le mot « letterman ») se gagne par le sport, elle ne s'achète pas.",
     "Le sukajan est la version japonaise. Pendant l'occupation américaine (1945 à 1952), des soldats stationnés à Yokosuka font broder des blousons souvenirs : le mot mêle « Yokosuka » et « jumper » prononcé à la japonaise. Ils sont en soie ou en rayonne, brodés de tigres, de dragons ou du mont Fuji. Kosho & Co., la société qui deviendra Toyo Enterprise, en aurait fabriqué la grande majorité, avec des artisans de l'industrie du kimono de Kiryu et d'Ashikaga.",
@@ -411,11 +411,11 @@
     {
      "q": "Qui a donné son nom à la Harrington ?",
      "options": [
+      "Le fondateur de Baracuta",
       "Un golfeur anglais",
-      "Un personnage de série, Rodney Harrington",
-      "Le fondateur de Baracuta"
+      "Un personnage de série, Rodney Harrington"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Rodney Harrington, personnage de Peyton Place (série américaine, 1964 à 1969). La veste est la G9 de Baracuta.",
      "ko": "Non : le nom vient d'un personnage de série, Rodney Harrington. La veste s'appelle G9 chez Baracuta."
     },
@@ -432,11 +432,11 @@
     {
      "q": "Quel détail fait un teddy ?",
      "options": [
-      "Manches en cuir et lettre en chenille",
       "Doublure tartan",
-      "Cordon de serrage au bas"
+      "Cordon de serrage au bas",
+      "Manches en cuir et lettre en chenille"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Des manches en cuir d'une autre couleur et une lettre en chenille : le look est fixé dans les années 1930.",
      "ko": "Non : un teddy a un corps en laine, des manches en cuir et une lettre en chenille. Le tartan est celui de la Harrington."
     }
@@ -500,22 +500,22 @@
     {
      "q": "Lequel se ferme avec des bûchettes et des cordes ?",
      "options": [
+      "Le trench",
       "Le caban",
-      "Le duffle-coat",
-      "Le trench"
+      "Le duffle-coat"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le duffle-coat : bûchettes de bois ou de corne et cordes, pensées pour des mains gantées.",
      "ko": "Non : c'est le duffle-coat. Le caban a de gros boutons, le trench une ceinture."
     },
     {
      "q": "À quoi servaient les anneaux en D de la ceinture du trench ?",
      "options": [
-      "À accrocher des grenades",
       "À porter cartes, sabre ou équipement",
-      "À fermer le col"
+      "À fermer le col",
+      "À accrocher des grenades"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "À porter des cartes, un sabre ou d'autres équipements. La légende des grenades est décrite comme un mythe.",
      "ko": "Non : les anneaux servaient à porter des cartes ou un sabre. La légende des grenades est un mythe."
     },
@@ -555,7 +555,7 @@
    },
    "paras": [
     "Les mots viennent du Grand Nord. « Parka » vient du nenets et apparaît en anglais en 1625 ; « anorak » vient du groenlandais et n'entre en anglais qu'en 1924. À l'origine, on les faisait en peau de caribou ou de phoque, pour la chasse et le kayak ; l'anorak passe au nylon au début des années 1950, et Vogue le présente comme pièce de mode en 1959. Un vrai anorak s'enfile par la tête, sans ouverture complète devant : si la veste s'ouvre de haut en bas, c'est une veste.",
-    "La parka militaire N-3B apparaît au début des années 1950, conçue pour descendre jusqu'à −51 °C ; son garnissage passe de la laine au polyester vers le milieu des années 1970. La M-51, dite « fishtail », est standardisée en 1951 selon la logique de son nom : le numéro est l'année. Les deux ont été copiées par de nombreux fabricants civils, qui les ont déclinées en toutes les couleurs dans les années 1970 et 1980. Quand tu vois une grande parka à capuche sur Vinted, vérifie la doublure et les coutures avant de croire au nom.",
+    "La parka militaire N-3B apparaît au début des années 1950, conçue pour descendre jusqu'à −51 °C ; son garnissage passe de la laine au polyester vers le milieu des années 1970. La M-51, dite « fishtail », est standardisée en 1951 selon la logique de son nom : le numéro est l'année. La N-3B, elle, a été copiée par de nombreux fabricants civils, qui l'ont déclinée en toutes les couleurs dans les années 1970 et 1980. Quand tu vois une grande parka à capuche sur Vinted, vérifie la doublure et les coutures avant de croire au nom.",
     "Le K-Way naît en 1965 à Paris : Léon-Claude Duhamel imagine un coupe-vent compact, dans un nylon enduit que son père s'est vu proposer par un tisseur belge. L'année suivante, l'agence Havas le rebaptise « K-Way », parce que « way » sonne américain. Aujourd'hui, la Le Vrai 4.0 Claude est annoncée à 10 000 mm de colonne d'eau et 10 000 de respirabilité, en matière 100 % recyclée. Elle se range dans sa poche, coûte 140 € sur le site de la marque, qui appartient depuis 2004 à BasicNet.",
     "Le Gore-Tex naît d'une surprise, dans une entreprise lancée en 1958 par Bill et Vieve Gore dans leur cave du Delaware. En 1969, leur fils Bob étire très vite du PTFE et, au lieu de casser, la matière devient une membrane pleine de pores. En 1976, Gore vend pour la première fois du tissu Gore-Tex, au catalogue Early Winters, qui présente sa veste comme « peut-être la veste la plus polyvalente jamais faite ». The North Face avance environ neuf milliards de pores par pouce carré : trop petits pour une goutte d'eau, assez grands pour la vapeur.",
     "Une veste « déperlante » fait perler l'eau grâce à un traitement de surface (DWR), mais il s'use, surtout avec les lavages en machine. Une coque (hardshell) ajoute une membrane et des coutures étanchées par une bande collée. Une softshell est un tissu stretch qui résiste au vent et à une averse sans être étanche. Pour la marque canadienne de coques haut de gamme, voir le <a href=\"https://damienrsl.github.io/cours-arcteryx/\">cours Arc'teryx</a>."
@@ -591,10 +591,10 @@
      "q": "Quel mot vient du groenlandais ?",
      "options": [
       "Parka",
-      "Anorak",
-      "Duffle"
+      "Duffle",
+      "Anorak"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Anorak, entré en anglais en 1924. Parka vient du nenets, déjà noté en 1625.",
      "ko": "Non : « anorak » vient du groenlandais. « Parka » vient du nenets, et « duffle » de la ville belge de Duffel."
     },
@@ -612,10 +612,10 @@
      "q": "À quel prix s'attendre en neuf pour un K-Way Le Vrai 4.0 Claude ?",
      "options": [
       "Environ 40 €",
-      "Environ 140 €",
-      "Environ 400 €"
+      "Environ 400 €",
+      "Environ 140 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Environ 140 € sur le site de K-Way le 30/11/2026, pour 10 000 mm de colonne d'eau annoncée.",
      "ko": "Non : environ 140 € sur le site de la marque le 30/11/2026."
     }
@@ -687,11 +687,11 @@
     {
      "q": "Quelle matière doit être recirée environ une fois par an ?",
      "options": [
+      "Le nylon",
       "La gabardine",
-      "Le coton ciré",
-      "Le nylon"
+      "Le coton ciré"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le coton ciré. Sans recirage, il perd son imperméabilité.",
      "ko": "Non : le coton ciré. Gabardine et nylon n'ont pas de cire à renouveler."
     },
@@ -766,10 +766,10 @@
     {
      "q": "Laquelle est la plus longue, d'après les cotes officielles de Barbour ?",
      "options": [
-      "La Bedale",
-      "La Beaufort"
+      "La Beaufort",
+      "La Bedale"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "La Beaufort : 84 à 86,5 cm de dos, contre 76 à 81 cm pour la Bedale.",
      "ko": "Non : la Beaufort, avec 84 à 86,5 cm de dos contre 76 à 81 cm pour la Bedale."
     },
@@ -838,19 +838,19 @@
      "q": "Dans le système en trois couches, quel est le rôle de la coque ?",
      "options": [
       "Évacuer la sueur",
-      "Isoler du froid",
-      "Protéger du vent et de l'eau"
+      "Protéger du vent et de l'eau",
+      "Isoler du froid"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "Protéger du vent et de l'eau. L'isolation, c'est la couche intermédiaire.",
      "ko": "Non : la coque protège du vent et de l'eau. La base évacue la sueur, la couche intermédiaire isole."
     },
     {
      "q": "Que contrôler en plus de la colonne d'eau d'une veste de pluie ?",
      "options": [
-      "Le logo",
+      "La couleur",
       "Les coutures étanchées",
-      "La couleur"
+      "Le logo"
      ],
      "bonne": 1,
      "ok": "Les coutures étanchées : sans elles, l'eau passe par les piqûres, même avec un tissu à 20 000 mm.",
@@ -873,7 +873,7 @@
     "Irving Schott et son frère Jack fondent Schott Bros en 1913, d'abord pour des imperméables. Irving nomme ses cuirs haut de gamme « Perfecto » d'après son cigare cubain préféré, et le Perfecto moto, à zip asymétrique, sort en 1928. Marlon Brando en porte un dans L'Équipée sauvage (1953), et des écoles interdisent le blouson. Attention : certaines sources disent que celui de Brando était une réplique de la marque Durable, pas un Schott.",
     "En 1936, Duncan Barbour lance la combinaison International pour la moto. Les équipes britanniques la portent aux courses internationales jusqu'en 1977, quand Barbour quitte la moto. En 1964, Steve McQueen et l'équipe américaine la portent aux Six Jours internationaux, en Allemagne de l'Est. Barbour sort sa première collection Steve McQueen en 2011, pour les 75 ans de l'International, après avoir reçu un premier Royal Warrant du duc d'Édimbourg en 1974.",
     "La M-65 est un vêtement militaire qui change de sens. Robert De Niro la porte dans Taxi Driver (1976), Sylvester Stallone dans Rambo, Woody Allen dans Annie Hall, rappelle Alpha. Les vétérans qui manifestent contre la guerre du Vietnam la portent aussi, et elle est produite pour les civils depuis le début des années 1970 au moins. C'est ce détour qui fait le mythe : une veste faite pour obéir devient une veste pour protester.",
-    "La Harrington est un petit vêtement de golf de Manchester que la télévision américaine transforme en star. La série Peyton Place le met en scène dès 1964, et la Britpop des années 1990 le fait revenir. Baracuta, qui la fabrique depuis les années 1930, a marqué les 85 ans du G9 par un livre en édition limitée. Elle est revenue au premier plan avec des groupes britanniques et, en France, son nom est même déposé comme marque depuis 1985, selon Wikipédia.",
+    "La Harrington est un petit vêtement de golf de Manchester que la télévision américaine transforme en star. La série Peyton Place le met en scène dès 1964, et la Britpop des années 1990 le fait revenir. Baracuta, qui dit la fabriquer depuis les années 1930, a marqué les 85 ans du G9 par un livre en édition limitée. Elle est revenue au premier plan avec des groupes britanniques et, en France, son nom est même déposé comme marque depuis 1985, selon Wikipédia.",
     "Le Type III de Levi's est dessiné par Jack Lucier et présenté en octobre 1961. Il devient Lot 70505 en 1967, pour aller avec le jean 505. Le nom « Trucker », lui, n'est inventé que vers la fin des années 1990, par des collectionneurs japonais de vintage. Le mot qui fait vendre aujourd'hui n'est donc pas celui de Levi's d'époque."
    ],
    "tableau": {
@@ -910,11 +910,11 @@
     {
      "q": "Quel film a rendu le blouson Perfecto célèbre ?",
      "options": [
-      "L'Équipée sauvage",
       "Taxi Driver",
-      "Top Gun"
+      "Top Gun",
+      "L'Équipée sauvage"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "L'Équipée sauvage (1953), avec Marlon Brando.",
      "ko": "Non : L'Équipée sauvage, avec Brando. Taxi Driver, c'est la M-65."
     },
@@ -931,9 +931,9 @@
     {
      "q": "Qui porte la M-65 dans Taxi Driver ?",
      "options": [
-      "Marlon Brando",
+      "Steve McQueen",
       "Robert De Niro",
-      "Steve McQueen"
+      "Marlon Brando"
      ],
      "bonne": 1,
      "ok": "Robert De Niro, en 1976, selon Alpha Industries. Brando, c'est le Perfecto, McQueen la Barbour.",
@@ -1021,11 +1021,11 @@
     {
      "q": "Quel détail est cité par des revendeurs comme signe d'une vraie Barbour ?",
      "options": [
+      "Un col en fourrure",
       "Des boutons et tirettes de zip gravés",
-      "Une doublure orange",
-      "Un col en fourrure"
+      "Une doublure orange"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Des boutons et des tirettes gravés au nom de la marque, selon des revendeurs. C'est un indice, pas une preuve.",
      "ko": "Non : ce sont les boutons et tirettes de zip gravés. L'orange est un détail de MA-1, la fourrure de G-1 ou de parka."
     },
@@ -1130,10 +1130,10 @@
      "q": "Quel est le prix catalogue de la Barbour Bedale sur le site allemand de la marque, le 30/11/2026 ?",
      "options": [
       "249 €",
-      "399 €",
-      "649 €"
+      "649 €",
+      "399 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "399 € pour la Bedale, 429 € pour la Beaufort.",
      "ko": "Non : 399 €. La Beaufort, plus longue, est à 429 €."
     }
@@ -1143,5 +1143,6 @@
     "cap": "Un coupe-vent K-Way bleu marine : capuche, zip à liserés jaune et blanc, logo sur la poitrine. Photo : Blyngre, CC BY-SA 3.0"
    }
   }
- ]
+ ],
+ "_melange": true
 }
